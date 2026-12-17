@@ -1,8 +1,8 @@
 class Deadwax < Formula
   desc "Terminal music player for Navidrome and other Subsonic servers"
   homepage "https://github.com/voidrender/deadwax"
-  url "https://github.com/voidrender/deadwax/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "1cf217d4ddc1ef95f49425e81294085b016a120586f5973e0a754b2510e63cba"
+  url "https://github.com/voidrender/deadwax/archive/refs/tags/v1.4.1.tar.gz"
+  sha256 "56f754bd932476e8ad1737dbff50f4043d8574dcacc79cf467e49d031c693029"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/voidrender/deadwax.git", branch: "main"
 
